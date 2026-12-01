@@ -10,8 +10,8 @@ jobs:
         python-version: ["3.8", "3.9", "3.10"]
     steps:
     - name: Set up Python
-        uses: actions/setup-python@v6
-        with:
+      uses: actions/setup-python@v6
+      with:
           python-version: ${{ matrix.python-version }}
     - name: Install dependencies
       run: |
