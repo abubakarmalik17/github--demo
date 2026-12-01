@@ -18,6 +18,6 @@ jobs:
         sudo apt-get update
         python -m pip install --upgrade pip
         pip install pylint
-    - name: Analysing the code with pylint
+    - name: Run Pylint
       run: |
-        pylint $(git ls-files '*.py')
+        pylint $(find . -name "*.py" -not -path "./.git/*")
